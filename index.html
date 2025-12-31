@@ -1,0 +1,1502 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bihar Board PYQ Series - Magnetism</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(to right, #0c2461, #1e3799);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-family: 'Times New Roman', serif;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header-box {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            backdrop-filter: blur(5px);
+        }
+        
+        .header-box h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+        }
+        
+        .header-box h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            color: #FFEB3B;
+        }
+        
+        .header-box p {
+            font-size: 18px;
+            margin: 5px 0;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 20px;
+            font-size: 17px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .email-contact {
+            background: linear-gradient(45deg, #FF6B6B, #FFE66D, #4ECDC4);
+            color: #0c2461;
+            font-weight: 800;
+            border: 2px solid white;
+        }
+        
+        .mobile-contact {
+            background: linear-gradient(45deg, #00b09b, #96c93d, #FFD166);
+            color: white;
+            font-weight: 800;
+            border: 2px solid white;
+        }
+        
+        .contact-item i {
+            font-size: 20px;
+        }
+        
+        .student-details {
+            padding: 25px;
+            background-color: #f8f9fa;
+            border-bottom: 2px dashed #ddd;
+        }
+        
+        .input-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .input-field {
+            flex: 1;
+            min-width: 280px;
+        }
+        
+        .input-field label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #0c2461;
+            font-size: 16px;
+        }
+        
+        .input-field input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        .input-field input:focus {
+            border-color: #4ECDC4;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.2);
+        }
+        
+        .timer-section {
+            padding: 15px 25px;
+            background-color: #e3f2fd;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #bbdefb;
+        }
+        
+        .timer {
+            font-size: 32px;
+            font-weight: bold;
+            color: #d32f2f;
+            background-color: white;
+            padding: 12px 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            font-family: 'Courier New', monospace;
+            min-width: 140px;
+            text-align: center;
+        }
+        
+        .timer-label {
+            font-size: 20px;
+            color: #0c2461;
+            font-weight: 700;
+        }
+        
+        .questions-container {
+            padding: 25px;
+        }
+        
+        .question {
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .question:last-child {
+            border-bottom: none;
+        }
+        
+        .question-text {
+            font-family: 'Times New Roman', serif;
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #0c2461;
+            line-height: 1.6;
+        }
+        
+        .hindi-text {
+            font-family: 'Arial', sans-serif;
+            color: #d32f2f;
+            margin-top: 8px;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .option {
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            background-color: #f9f9f9;
+        }
+        
+        .option:hover {
+            background-color: #e3f2fd;
+            border-color: #90caf9;
+            transform: translateY(-2px);
+        }
+        
+        .option.selected {
+            background-color: #bbdefb;
+            border-color: #2196f3;
+            font-weight: bold;
+            box-shadow: 0 3px 8px rgba(33, 150, 243, 0.3);
+        }
+        
+        .hindi-option {
+            font-family: 'Arial', sans-serif;
+            color: #666;
+            margin-top: 5px;
+            font-size: 15px;
+        }
+        
+        .submit-section {
+            padding: 25px;
+            text-align: center;
+            background-color: #f8f9fa;
+            border-top: 2px dashed #ddd;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(to right, #0c2461, #1e3799);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+        
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+        
+        .result-section {
+            padding: 25px;
+            background-color: #e8f5e9;
+            border-radius: 10px;
+            margin: 20px;
+            display: none;
+        }
+        
+        .result-title {
+            color: #2e7d32;
+            font-size: 26px;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 2px solid #a5d6a7;
+            padding-bottom: 12px;
+            font-weight: 700;
+        }
+        
+        .score-display {
+            font-size: 42px;
+            font-weight: bold;
+            color: #0c2461;
+            text-align: center;
+            margin: 20px 0;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .wrong-questions {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #ffebee;
+            border-radius: 10px;
+        }
+        
+        .wrong-title {
+            color: #c62828;
+            margin-bottom: 15px;
+            font-weight: 700;
+            font-size: 18px;
+        }
+        
+        .wrong-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        
+        .wrong-item {
+            background-color: #ffcdd2;
+            color: #b71c1c;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 700;
+        }
+        
+        .feedback {
+            font-size: 22px;
+            padding: 18px;
+            border-radius: 10px;
+            margin-top: 25px;
+            text-align: center;
+            font-weight: 700;
+        }
+        
+        .excellent {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            border-left: 6px solid #4caf50;
+        }
+        
+        .good {
+            background-color: #e3f2fd;
+            color: #1565c0;
+            border-left: 6px solid #2196f3;
+        }
+        
+        .improvement {
+            background-color: #ffebee;
+            color: #c62828;
+            border-left: 6px solid #f44336;
+        }
+        
+        .answer-key {
+            padding: 25px;
+            background-color: #f5f5f5;
+            border-top: 3px solid #ddd;
+            margin-top: 20px;
+            display: none;
+        }
+        
+        .answer-key-title {
+            font-size: 24px;
+            color: #0c2461;
+            margin-bottom: 25px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .key-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 12px;
+        }
+        
+        .key-item {
+            background-color: white;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+            font-weight: 700;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .key-q {
+            color: #666;
+        }
+        
+        .key-ans {
+            color: #0c2461;
+            background-color: #e3f2fd;
+            padding: 4px 10px;
+            border-radius: 5px;
+            min-width: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 24px;
+            }
+            
+            .options {
+                grid-template-columns: 1fr;
+            }
+            
+            .input-group {
+                flex-direction: column;
+            }
+            
+            .input-field {
+                min-width: 100%;
+            }
+            
+            .timer-section {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .contact-item {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+        }
+        
+        .test-info {
+            text-align: center;
+            margin-top: 10px;
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 16px;
+        }
+        
+        .question-number {
+            background-color: #1e3799;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        .whatsapp-notification {
+            padding: 15px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+            display: none;
+        }
+        
+        .whatsapp-notification i {
+            font-size: 24px;
+            margin-right: 10px;
+        }
+        
+        .bihar-board-badge {
+            background: linear-gradient(45deg, #FF9933, #FFFFFF, #138808);
+            color: #0c2461;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 800;
+            display: inline-block;
+            margin-bottom: 10px;
+            border: 2px solid #0c2461;
+        }
+        
+        .preview-message {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border-left: 4px solid #25D366;
+            font-family: monospace;
+            white-space: pre-wrap;
+            display: none;
+        }
+        
+        .email-gradient {
+            background: linear-gradient(90deg, #FF512F 0%, #F09819 50%, #FF512F 100%);
+            background-size: 200% auto;
+            color: white;
+            animation: shine 3s linear infinite;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        
+        @keyframes shine {
+            to {
+                background-position: 200% center;
+            }
+        }
+        
+        .mobile-gradient {
+            background: linear-gradient(90deg, #00b09b 0%, #96c93d 50%, #00b09b 100%);
+            background-size: 200% auto;
+            color: white;
+            animation: shine 3s linear infinite;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        
+        .year-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+        
+        .year-2025 { background-color: #FF6B6B; color: white; }
+        .year-2024 { background-color: #4ECDC4; color: white; }
+        .year-2023 { background-color: #FFD166; color: #333; }
+        .year-2022 { background-color: #06D6A0; color: white; }
+        .year-2021 { background-color: #118AB2; color: white; }
+        .year-2020 { background-color: #EF476F; color: white; }
+        .year-2019 { background-color: #073B4C; color: white; }
+        .year-2018 { background-color: #7209B7; color: white; }
+        .year-2017 { background-color: #F72585; color: white; }
+        .year-2016 { background-color: #3A86FF; color: white; }
+        .year-2015 { background-color: #FB5607; color: white; }
+        .year-2014 { background-color: #8338EC; color: white; }
+        .year-2013 { background-color: #FF006E; color: white; }
+        .year-2012 { background-color: #3A86FF; color: white; }
+        .year-2011 { background-color: #FFBE0B; color: #333; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ISLAMIA (+2) HIGH SCHOOL SIMRI BAKHTIYARPUR SAHARSA</h1>
+            
+            <div class="header-box">
+                <div class="bihar-board-badge">Bihar Board PYQ Series</div>
+                <h2>Science (Physics) Online Test</h2>
+                <h3>Chapter: Magnetism & Electromagnetism</h3>
+                <p>• Based on Bihar Board Previous Year Questions</p>
+                <p>• Class 10 Science - Physics Chapter | Bilingual Questions</p>
+            </div>
+            
+            <div class="test-info">
+                <p>PYQ Test Series | 45 MCQs | 25 Minutes</p>
+            </div>
+            
+            <div class="contact-info">
+                <div class="contact-item email-contact">
+                    <i class="fas fa-envelope"></i>
+                    <span class="email-gradient">Email: seraj52.sab@gmail.com</span>
+                </div>
+                <div class="contact-item mobile-contact">
+                    <i class="fas fa-phone"></i>
+                    <span class="mobile-gradient">Mobile: 9576739852</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="student-details">
+            <div class="input-group">
+                <div class="input-field">
+                    <label for="studentName"><i class="fas fa-user"></i> Student Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your full name">
+                </div>
+                <div class="input-field">
+                    <label for="rollNumber"><i class="fas fa-id-card"></i> Roll Number</label>
+                    <input type="text" id="rollNumber" placeholder="Enter your roll number">
+                </div>
+            </div>
+        </div>
+        
+        <div class="timer-section">
+            <div class="timer-label">
+                <i class="fas fa-clock"></i> Time Remaining:
+            </div>
+            <div class="timer" id="timer">25:00</div>
+        </div>
+        
+        <div class="questions-container" id="questionsContainer">
+            <!-- Questions will be dynamically inserted here -->
+        </div>
+        
+        <div class="submit-section">
+            <button class="submit-btn" id="submitBtn">
+                <i class="fas fa-paper-plane"></i> Submit Test
+            </button>
+        </div>
+        
+        <div class="preview-message" id="previewMessage">
+            <!-- WhatsApp message preview will be shown here -->
+        </div>
+        
+        <div class="whatsapp-notification" id="whatsappNotification">
+            <i class="fab fa-whatsapp"></i>
+            <span id="whatsappMessage">Test results have been prepared for WhatsApp sharing!</span>
+        </div>
+        
+        <div class="result-section" id="resultSection">
+            <h2 class="result-title">Test Result</h2>
+            <div id="resultDetails"></div>
+            <div class="score-display" id="scoreDisplay"></div>
+            <div id="feedback"></div>
+            
+            <div class="wrong-questions" id="wrongQuestions">
+                <div class="wrong-title">Incorrect Questions:</div>
+                <div class="wrong-list" id="wrongList"></div>
+            </div>
+        </div>
+        
+        <div class="answer-key" id="answerKey">
+            <h3 class="answer-key-title">Answer Key</h3>
+            <div class="key-grid" id="keyGrid"></div>
+        </div>
+    </div>
+
+    <script>
+        // 45 Magnetism MCQs with bilingual text and year indicators
+        const questions = [
+            {
+                year: "2025A",
+                yearClass: "year-2025",
+                question: "A freely suspended horizontal magnet always rests in the rest position:",
+                hindiQuestion: "हवा में स्वतंत्र रूप से लटका हुआ क्षैतिज चुम्बक हमेशा आराम की स्थिति में रहता है:",
+                options: [
+                    "In any direction / किसी भी दिशा में",
+                    "In the east-west direction / पूरब-पश्चिम दिशा में",
+                    "In the north-south direction / उत्तर-दक्षिण दिशा में",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 2
+            },
+            {
+                year: "2025A",
+                yearClass: "year-2025",
+                question: "If a compass is placed near a current-carrying wire, the compass needle will:",
+                hindiQuestion: "यदि एक विद्युत धारावाही तार के समीप कम्पास रखा जाता है, तो यह कम्पास की सुई:",
+                options: [
+                    "Be deflected / विक्षेपित होगी",
+                    "Deflect the current-carrying wire / धारावाही तार विक्षेपित होगी",
+                    "Not be deflected / विक्षेपित नहीं होगी",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 0
+            },
+            {
+                year: "2025A",
+                yearClass: "year-2025",
+                question: "Faraday made several revolutionary discoveries, which include:",
+                hindiQuestion: "फेराई ने बहुत से क्रांतिकारी खोज की जिनमें शामिल है:",
+                options: [
+                    "Electromagnetic induction / विद्युत चुंबकीय प्रेरण",
+                    "Laws of electrolysis / विद्युत अपघटन के नियम",
+                    "Both (A) and (B) / (A) और (B) दोनों",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 2
+            },
+            {
+                year: "General",
+                yearClass: "year-2014",
+                question: "An electric motor converts:",
+                hindiQuestion: "विद्युत मोटर परिवर्तित करता है:",
+                options: [
+                    "Chemical energy into electrical energy / रासायनिक ऊर्जा को विद्युत ऊर्जा में",
+                    "Electrical energy into mechanical energy / विद्युत ऊर्जा को यांत्रिक ऊर्जा में",
+                    "Mechanical energy into electrical energy / यांत्रिक ऊर्जा को विद्युत ऊर्जा में",
+                    "Electrical energy into chemical energy / विद्युत ऊर्जा को रासायनिक ऊर्जा में"
+                ],
+                correct: 1
+            },
+            {
+                year: "General",
+                yearClass: "year-2014",
+                question: "In Fleming's left-hand rule, the index finger of the left hand indicates:",
+                hindiQuestion: "फ्लेमिंग के वाम हस्त नियम में वायें हाथ की तर्जनी संकेत करती है:",
+                options: [
+                    "The direction of the magnetic field / चुम्बकीय क्षेत्र की दिशा",
+                    "The direction of the electric force on the conductor / चालक पर आरोपित विद्युत बल की दिशा",
+                    "The direction of the electric current in the conductor / चालक में प्रवाहित विद्युत धारा की दिशा",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 0
+            },
+            {
+                year: "2025A",
+                yearClass: "year-2025",
+                question: "When an electric current flows through a conductor, what type of magnetic fields are produced above and below the wire?",
+                hindiQuestion: "किसी चालक तार से विद्युत धारा प्रवाहित करने पर तार के ऊपर तथा नीचे किन प्रकार के चुंबकीय क्षेत्र पैदा होते हैं?",
+                options: [
+                    "Opposite types / विपरीत प्रकार के",
+                    "Similar types / समान प्रकार के",
+                    "No magnetic field / किसी भी प्रकार के नहीं",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 0
+            },
+            {
+                year: "General",
+                yearClass: "year-2014",
+                question: "The working principle of an electric motor is based on:",
+                hindiQuestion: "विद्युत मोटर किस सिद्धांत पर आधारित है?",
+                options: [
+                    "The magnetic effect of electric current / विद्युत-धारा और चुम्बकीय प्रभाव पर",
+                    "The rotation of the armature / आर्मेचर के धूर्णन पर",
+                    "Both (A) and (B) / (A) और (B) दोनों",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 0
+            },
+            {
+                year: "General",
+                yearClass: "year-2014",
+                question: "The direction of induced current is determined by:",
+                hindiQuestion: "प्रेरित धारा की दिशा का निर्धारण होता है:",
+                options: [
+                    "Lenz's law / लेंज के नियम से",
+                    "Fleming's left-hand rule / फ्लेमिंग के वाम-हस्त नियम से",
+                    "Fleming's right-hand rule / दक्षिण-हस्त नियम से",
+                    "Ohm's law / ओम के नियम से"
+                ],
+                correct: 2
+            },
+            {
+                year: "2025A",
+                yearClass: "year-2025",
+                question: "The frequency of alternating current produced in India is:",
+                hindiQuestion: "भारत में उत्पादित प्रत्यावर्ती विद्युत धारा की आवृत्ति होती है:",
+                options: [
+                    "80 Hz",
+                    "70 Hz",
+                    "60 Hz",
+                    "50 Hz"
+                ],
+                correct: 3
+            },
+            {
+                year: "General",
+                yearClass: "year-2014",
+                question: "What type of current is obtained from a dynamo?",
+                hindiQuestion: "डायनेमो से किस प्रकार की धारा प्राप्त होती है?",
+                options: [
+                    "Direct current / दिष्ट धारा",
+                    "Alternating current / प्रत्यावर्ती धारा",
+                    "Both (A) and (B) / (A) और (B) दोनों",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 1
+            },
+            {
+                year: "2011A, 2016A",
+                yearClass: "year-2011",
+                question: "An electric fuse operates based on the:",
+                hindiQuestion: "विद्युत फ्यूज कार्य करता है:",
+                options: [
+                    "Heating effect of electric current / विद्युत धारा के ऊष्मीय प्रभाव पर",
+                    "Magnetic effect of electric current / विद्युत धारा के चुंबकीय प्रभाव पर",
+                    "Chemical effect of electric current / विद्युत धारा के रासायनिक प्रभाव पर",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 0
+            },
+            {
+                year: "2012A, 2014A, 2017A",
+                yearClass: "year-2012",
+                question: "The device used to produce electric current is called:",
+                hindiQuestion: "विद्युत धारा उत्पन्न करने की युक्ति को कहते हैं:",
+                options: [
+                    "Generator / जनित्र",
+                    "Galvanometer / गैल्वेनोमीटर",
+                    "Ammeter / एमीटर",
+                    "Motor / मोटर"
+                ],
+                correct: 0
+            },
+            {
+                year: "2012A, 2015A",
+                yearClass: "year-2012",
+                question: "During short-circuiting, the value of current in the circuit:",
+                hindiQuestion: "लघुपथन के समय परिपथ में विद्युत धारा का मान:",
+                options: [
+                    "Decreases / कम हो जाता है",
+                    "Remains constant / स्थिर रहती है",
+                    "Increases significantly / बहुत अधिक बढ़ जाता है",
+                    "Continuously changes / निरंतर परिवर्तित होता रहता है"
+                ],
+                correct: 2
+            },
+            {
+                year: "2014A",
+                yearClass: "year-2014",
+                question: "The principle of an electric generator is based on:",
+                hindiQuestion: "विद्युत जनित्र का सिद्धांत आधारित है:",
+                options: [
+                    "Heating effect of electric current / विद्युत धारा के ऊष्मीय प्रभाव पर",
+                    "Induced electric current / प्रेरित विद्युत धारा पर",
+                    "Electromagnetic induction / विद्युत चुम्बकीय प्रेरण पर",
+                    "Inductive magnetism / प्रेरक चुम्बकत्व पर"
+                ],
+                correct: 2
+            },
+            {
+                year: "BM 2013",
+                yearClass: "year-2013",
+                question: "In Fleming's right-hand rule, the thumb indicates:",
+                hindiQuestion: "फ्लेमिंग के दक्षिण-हस्त नियम में अंगूठा संकेत करता है:",
+                options: [
+                    "Current / धारा का",
+                    "Magnetic field / चुम्बकीय क्षेत्र का",
+                    "Force / बल का",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 2
+            },
+            {
+                year: "2014A",
+                yearClass: "year-2014",
+                question: "Which type of rod is generally used to make an electromagnet?",
+                hindiQuestion: "विद्युत चुम्बक बनाने के लिए आमतौर पर किस प्रकार की छड़ का उपयोग होता है?",
+                options: [
+                    "Steel / इस्पात",
+                    "Brass / पीतल",
+                    "Soft iron / नरम लोहा",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 2
+            },
+            {
+                year: "2014A",
+                yearClass: "year-2014",
+                question: "Who discovered electromagnetic induction?",
+                hindiQuestion: "विद्युत चुम्बकीय प्रेरण की खोज किसने की?",
+                options: [
+                    "Faraday / फैराडे",
+                    "Maxwell / मैक्सवेल",
+                    "Ampere / एम्पियर",
+                    "Fleming / फ्लेमिंग"
+                ],
+                correct: 0
+            },
+            {
+                year: "2014A, 2020A",
+                yearClass: "year-2014",
+                question: "The electric supply in our homes is:",
+                hindiQuestion: "हमारे घरों में विद्युत आपूर्ति होती है:",
+                options: [
+                    "220 V direct current / 220 V दिष्ट धारा",
+                    "12 V direct current / 12 V दिष्ट धारा",
+                    "220 V alternating current / 220 V प्रत्यावर्ती धारा",
+                    "12 V alternating current / 12 V प्रत्यावर्ती धारा"
+                ],
+                correct: 2
+            },
+            {
+                year: "2014A",
+                yearClass: "year-2014",
+                question: "If a soft iron rod is placed inside a current-carrying solenoid, what is formed?",
+                hindiQuestion: "यदि नरम लोहे की छड़ को धारावाही परिनालिका के अंदर रखा जाता है, तो क्या बनता है?",
+                options: [
+                    "Permanent magnet / स्थायी चुंबक",
+                    "Electromagnet / विद्युत चुम्बक",
+                    "No magnet is formed / कोई चुंबक नहीं बनता",
+                    "The magnet formed will not show magnetic lines / बनने वाला चुंबक चुंबकीय रेखाएँ प्रदर्शित नहीं करेगा"
+                ],
+                correct: 1
+            },
+            {
+                year: "2017A, 2021A",
+                yearClass: "year-2017",
+                question: "A dynamo converts mechanical energy into:",
+                hindiQuestion: "डायनेमो यांत्रिक ऊर्जा को परिवर्तित करता है:",
+                options: [
+                    "Sound energy / ध्वनि ऊर्जा में",
+                    "Electrical energy / विद्युत ऊर्जा में",
+                    "Solar energy / सौर ऊर्जा में",
+                    "None / कोई नहीं"
+                ],
+                correct: 1
+            },
+            {
+                year: "2017A",
+                yearClass: "year-2017",
+                question: "Domestic electrical accidents are caused due to:",
+                hindiQuestion: "घरेलू विद्युत दुर्घटनाएँ होती हैं:",
+                options: [
+                    "Fuse wire / फ्यूज तार के कारण",
+                    "Short circuit / लघुपथन के कारण",
+                    "High current flow / उच्च धारा प्रवाह के कारण",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 1
+            },
+            {
+                year: "2018A, 2024A",
+                yearClass: "year-2018",
+                question: "In domestic wiring, the colors of the live, neutral, and earth wires are:",
+                hindiQuestion: "घरेलू वायरिंग में लाइव, न्यूट्रल और अर्थ तारों के रंग होते हैं:",
+                options: [
+                    "Green, Black, Red / हरा, काला, लाल",
+                    "Red, Green, Black / लाल, हरा, काला",
+                    "Red, Black, Green / लाल, काला, हरा",
+                    "Black, Red, Green / काला, लाल, हरा"
+                ],
+                correct: 2
+            },
+            {
+                year: "2018A",
+                yearClass: "year-2018",
+                question: "What is the direction of magnetic field lines inside a bar magnet?",
+                hindiQuestion: "एक छड़ चुंबक के अंदर चुंबकीय क्षेत्र रेखाओं की दिशा क्या होती है?",
+                options: [
+                    "North pole to South pole / उत्तर ध्रुव से दक्षिण ध्रुव",
+                    "South pole to North pole / दक्षिण ध्रुव से उत्तर ध्रुव",
+                    "North pole to West pole / उत्तर ध्रुव से पश्चिम ध्रुव",
+                    "South pole to West pole / दक्षिण ध्रुव से पश्चिम ध्रुव"
+                ],
+                correct: 1
+            },
+            {
+                year: "2018A, 2020A",
+                yearClass: "year-2018",
+                question: "A positively charged particle (α-particle) projected towards the west is deflected towards the north by a magnetic field. What is the direction of the magnetic field?",
+                hindiQuestion: "पश्चिम की ओर प्रक्षेपित एक धनावेशित कण (α-कण) चुंबकीय क्षेत्र द्वारा उत्तर की ओर विक्षेपित होता है। चुंबकीय क्षेत्र की दिशा क्या है?",
+                options: [
+                    "South / दक्षिण",
+                    "East / पूर्व",
+                    "Downwards / नीचे की ओर",
+                    "Upwards / ऊपर की ओर"
+                ],
+                correct: 3
+            },
+            {
+                year: "2018A",
+                yearClass: "year-2018",
+                question: "The magnetic field inside a long, straight current-carrying solenoid is:",
+                hindiQuestion: "एक लंबी, सीधी धारावाही परिनालिका के अंदर चुंबकीय क्षेत्र:",
+                options: [
+                    "Zero / शून्य होता है",
+                    "Decreases at the ends / सिरों पर घटता है",
+                    "Increases at the ends / सिरों पर बढ़ता है",
+                    "Same at all points / सभी बिंदुओं पर समान होता है"
+                ],
+                correct: 3
+            },
+            {
+                year: "2018S",
+                yearClass: "year-2018",
+                question: "Which of the following properties of a proton does not change when it moves freely in a magnetic field?",
+                hindiQuestion: "निम्नलिखित में से प्रोटॉन का कौन-सा गुण चुंबकीय क्षेत्र में मुक्त रूप से गति करते समय परिवर्तित नहीं होता?",
+                options: [
+                    "Speed / चाल",
+                    "Velocity / वेग",
+                    "Momentum / संवेग",
+                    "None / कोई नहीं"
+                ],
+                correct: 0
+            },
+            {
+                year: "2018S",
+                yearClass: "year-2018",
+                question: "Which of the following helps to determine the direction of the magnetic field produced by a current-carrying conductor?",
+                hindiQuestion: "निम्नलिखित में से कौन धारावाही चालक द्वारा उत्पन्न चुंबकीय क्षेत्र की दिशा निर्धारित करने में मदद करता है?",
+                options: [
+                    "Right-hand thumb rule / दक्षिण-हस्त अंगूठा नियम",
+                    "Fleming's left-hand rule / फ्लेमिंग का वाम-हस्त नियम",
+                    "Fleming's right-hand rule / फ्लेमिंग का दक्षिण-हस्त नियम",
+                    "All of these / इनमें से सभी"
+                ],
+                correct: 0
+            },
+            {
+                year: "2018A",
+                yearClass: "year-2018",
+                question: "Which of the following best describes the magnetic field near a long straight current-carrying wire?",
+                hindiQuestion: "निम्नलिखित में से कौन एक लंबे सीधे धारावाही तार के निकट चुंबकीय क्षेत्र का सबसे अच्छा वर्णन करता है?",
+                options: [
+                    "Magnetic field lines are perpendicular to the wire / चुंबकीय क्षेत्र रेखाएँ तार के लंबवत होती हैं",
+                    "Magnetic field lines are parallel to the wire / चुंबकीय क्षेत्र रेखाएँ तार के समांतर होती हैं",
+                    "Magnetic field lines are circular / चुंबकीय क्षेत्र रेखाएँ वृत्ताकार होती हैं",
+                    "The wire is the center of concentric magnetic field lines / चुम्बकीय क्षेत्र की संकेन्द्री क्षेत्र रेखाओं का केन्द्र तार होता है"
+                ],
+                correct: 3
+            },
+            {
+                year: "2018A, 2024A",
+                yearClass: "year-2018",
+                question: "A rectangular coil of copper wire is rotated in a magnetic field. After how many rotations does the direction of the induced current change?",
+                hindiQuestion: "तांबे के तार की एक आयताकार कुण्डली को चुंबकीय क्षेत्र में घुमाया जाता है। कितने घूर्णन के बाद प्रेरित धारा की दिशा बदल जाती है?",
+                options: [
+                    "Two / दो",
+                    "One / एक",
+                    "Half / आधा",
+                    "Quarter / चौथाई"
+                ],
+                correct: 2
+            },
+            {
+                year: "2018A, 2024A",
+                yearClass: "year-2018",
+                question: "In which device does the split ring act as a commutator?",
+                hindiQuestion: "किस युक्ति में विभक्त वलय दिक्-परिवर्तक का कार्य करता है?",
+                options: [
+                    "Electric generator / विद्युत जनित्र",
+                    "Electric motor / विद्युत मोटर",
+                    "Galvanometer / गैल्वेनोमीटर",
+                    "Voltmeter / वोल्टमीटर"
+                ],
+                correct: 1
+            },
+            {
+                year: "2018A, 2024A",
+                yearClass: "year-2018",
+                question: "The color of the neutral wire in a domestic electric circuit is:",
+                hindiQuestion: "घरेलू विद्युत परिपथ में न्यूट्रल तार का रंग होता है:",
+                options: [
+                    "Red / लाल",
+                    "Green / हरा",
+                    "Black / काला",
+                    "Yellow / पीला"
+                ],
+                correct: 2
+            },
+            {
+                year: "2019A",
+                yearClass: "year-2019",
+                question: "In Fleming's left-hand rule, the index finger indicates:",
+                hindiQuestion: "फ्लेमिंग के वाम-हस्त नियम में तर्जनी संकेत करती है:",
+                options: [
+                    "Direction of force on the conductor / चालक पर बल की दिशा",
+                    "Direction of current in the conductor / चालक में धारा की दिशा",
+                    "Direction of the magnetic field / चुंबकीय क्षेत्र की दिशा",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 2
+            },
+            {
+                year: "2019A",
+                yearClass: "year-2019",
+                question: "During overloading, the value of current in the electric circuit:",
+                hindiQuestion: "अतिभारण के समय विद्युत परिपथ में धारा का मान:",
+                options: [
+                    "Decreases significantly / बहुत कम हो जाता है",
+                    "Does not change / परिवर्तित नहीं होता है",
+                    "Increases significantly / बहुत अधिक बढ़ जाता है",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 2
+            },
+            {
+                year: "2018A",
+                yearClass: "year-2018",
+                question: "If a voltmeter scale has 20 divisions between 0 V and 1 V, what is its least count?",
+                hindiQuestion: "यदि वोल्टमीटर के स्केल पर 0 V और 1 V के बीच 20 विभाजन हैं, तो इसका अल्प मापांक क्या है?",
+                options: [
+                    "0.5 V",
+                    "0.05 V",
+                    "0.005 V",
+                    "0.0005 V"
+                ],
+                correct: 1
+            },
+            {
+                year: "BM 2019",
+                yearClass: "year-2019",
+                question: "If the index finger, middle finger, and thumb of the left hand are stretched perpendicular to each other, and the index finger points in the direction of the magnetic field, the middle finger in the direction of current, then the thumb will indicate:",
+                hindiQuestion: "यदि बाएँ हाथ की तर्जनी, मध्यमा और अंगूठे को परस्पर लंबवत फैलाया जाए, और तर्जनी चुंबकीय क्षेत्र की दिशा में तथा मध्यमा धारा की दिशा में संकेत करें, तो अंगूठा संकेत करेगा:",
+                options: [
+                    "Direction of the force applied / आरोपित बल की दिशा",
+                    "Direction opposite to the force applied / आरोपित बल के विपरीत दिशा",
+                    "Any direction of force and field / बल और क्षेत्र की किसी भी दिशा",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 0
+            },
+            {
+                year: "General",
+                yearClass: "year-2014",
+                question: "The commercial unit of electrical energy is:",
+                hindiQuestion: "विद्युत ऊर्जा की व्यापारिक इकाई है:",
+                options: [
+                    "Watt / वाट",
+                    "Watt-hour / वाट-घंटा",
+                    "Unit / यूनिट",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 2
+            },
+            {
+                year: "2020A",
+                yearClass: "year-2020",
+                question: "An electric motor converts:",
+                hindiQuestion: "विद्युत मोटर परिवर्तित करता है:",
+                options: [
+                    "Mechanical energy into electrical energy / यांत्रिक ऊर्जा को विद्युत ऊर्जा में",
+                    "Chemical energy into electrical energy / रासायनिक ऊर्जा को विद्युत ऊर्जा में",
+                    "Electrical energy into chemical energy / विद्युत ऊर्जा को रासायनिक ऊर्जा में",
+                    "Electrical energy into mechanical energy / विद्युत ऊर्जा को यांत्रिक ऊर्जा में"
+                ],
+                correct: 3
+            },
+            {
+                year: "2020A",
+                yearClass: "year-2020",
+                question: "What type of current is obtained from a battery?",
+                hindiQuestion: "बैटरी से किस प्रकार की धारा प्राप्त होती है?",
+                options: [
+                    "Alternating current / प्रत्यावर्ती धारा",
+                    "Direct current / दिष्ट धारा",
+                    "Both (A) and (B) / (A) और (B) दोनों",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 1
+            },
+            {
+                year: "2020A",
+                yearClass: "year-2020",
+                question: "Switches are connected in:",
+                hindiQuestion: "स्विच लगाए जाते हैं:",
+                options: [
+                    "Neutral wire / न्यूट्रल तार में",
+                    "Live wire / लाइव तार में",
+                    "Earth wire / अर्थ तार में",
+                    "All of these / इनमें से सभी"
+                ],
+                correct: 1
+            },
+            {
+                year: "2022A",
+                yearClass: "year-2022",
+                question: "The frequency of alternating current produced in India is:",
+                hindiQuestion: "भारत में उत्पादित प्रत्यावर्ती धारा की आवृत्ति है:",
+                options: [
+                    "80 Hz",
+                    "70 Hz",
+                    "60 Hz",
+                    "50 Hz"
+                ],
+                correct: 3
+            },
+            {
+                year: "2022A",
+                yearClass: "year-2022",
+                question: "Wavelength is generally expressed in:",
+                hindiQuestion: "तरंगदैर्घ्य को सामान्यतः व्यक्त किया जाता है:",
+                options: [
+                    "Meter / मीटर में",
+                    "Hz / हर्ट्ज़ में",
+                    "Meter/second / मीटर/सेकंड में",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 1
+            },
+            {
+                year: "2023A",
+                yearClass: "year-2023",
+                question: "Who discovered the magnetic effect of electric current?",
+                hindiQuestion: "विद्युत धारा के चुंबकीय प्रभाव की खोज किसने की?",
+                options: [
+                    "Faraday / फैराडे",
+                    "Ampere / एम्पियर",
+                    "Bohr / बोर",
+                    "Oersted / ऑर्स्टेड"
+                ],
+                correct: 3
+            },
+            {
+                year: "2023A",
+                yearClass: "year-2023",
+                question: "The SI unit of magnetic flux is:",
+                hindiQuestion: "चुंबकीय फ्लक्स का SI मात्रक है:",
+                options: [
+                    "Watt / वाट",
+                    "Weber / वेबर",
+                    "Joule / जूल",
+                    "Newton / न्यूटन"
+                ],
+                correct: 1
+            },
+            {
+                year: "2023A",
+                yearClass: "year-2023",
+                question: "During short-circuiting, the resistance of the circuit:",
+                hindiQuestion: "लघुपथन के समय परिपथ का प्रतिरोध:",
+                options: [
+                    "Does not change / परिवर्तित नहीं होता",
+                    "Becomes very low / बहुत कम हो जाता है",
+                    "Becomes very high / बहुत अधिक बढ़ जाता है",
+                    "None of these / इनमें से कोई नहीं"
+                ],
+                correct: 1
+            },
+            {
+                year: "2024A",
+                yearClass: "year-2024",
+                question: "The frequency of alternating current in a domestic electric circuit is:",
+                hindiQuestion: "घरेलू वैद्युत परिपथ में प्रत्यावर्ती धारा की आवृत्ति होती है:",
+                options: [
+                    "50 Hz",
+                    "60 Hz",
+                    "100 Hz",
+                    "220 Hz"
+                ],
+                correct: 0
+            }
+        ];
+
+        // Timer variables - 25 minutes
+        let timeLeft = 25 * 60;
+        let timerInterval;
+        
+        // User selections
+        let userAnswers = new Array(questions.length).fill(null);
+        
+        // Initialize the test
+        document.addEventListener('DOMContentLoaded', function() {
+            renderQuestions();
+            startTimer();
+            setupEventListeners();
+        });
+        
+        // Render all 45 questions with bilingual text
+        function renderQuestions() {
+            const container = document.getElementById('questionsContainer');
+            container.innerHTML = '';
+            
+            questions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'question';
+                
+                questionDiv.innerHTML = `
+                    <div class="question-text">
+                        <span class="question-number">${index + 1}</span>
+                        ${q.question}
+                        <span class="year-badge ${q.yearClass}">${q.year}</span>
+                        <div class="hindi-text">${q.hindiQuestion}</div>
+                    </div>
+                    <div class="options">
+                        ${q.options.map((option, optIndex) => {
+                            const parts = option.split(' / ');
+                            const english = parts[0];
+                            const hindi = parts[1] || '';
+                            return `
+                                <div class="option" data-q="${index}" data-opt="${optIndex}">
+                                    ${String.fromCharCode(65 + optIndex)}) ${english}
+                                    ${hindi ? `<div class="hindi-option">${hindi}</div>` : ''}
+                                </div>
+                            `;
+                        }).join('')}
+                    </div>
+                `;
+                container.appendChild(questionDiv);
+            });
+            
+            // Add click event to options
+            document.querySelectorAll('.option').forEach(option => {
+                option.addEventListener('click', function() {
+                    const qIndex = parseInt(this.getAttribute('data-q'));
+                    const optIndex = parseInt(this.getAttribute('data-opt'));
+                    
+                    // Remove selected class from other options in this question
+                    const questionOptions = document.querySelectorAll(`.option[data-q="${qIndex}"]`);
+                    questionOptions.forEach(opt => opt.classList.remove('selected'));
+                    
+                    // Add selected class to clicked option
+                    this.classList.add('selected');
+                    
+                    // Store user's answer
+                    userAnswers[qIndex] = optIndex;
+                });
+            });
+        }
+        
+        // Timer function - 25 minutes
+        function startTimer() {
+            updateTimerDisplay();
+            
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                updateTimerDisplay();
+                
+                if (timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    submitTest();
+                }
+            }, 1000);
+        }
+        
+        function updateTimerDisplay() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            document.getElementById('timer').textContent = 
+                `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            
+            // Change color when less than 5 minutes remain
+            if (timeLeft < 300) {
+                document.getElementById('timer').style.color = '#ff0000';
+                document.getElementById('timer').style.animation = 'pulse 1s infinite';
+            }
+            
+            // Add pulse animation style
+            if (!document.querySelector('#timerStyles')) {
+                const style = document.createElement('style');
+                style.id = 'timerStyles';
+                style.textContent = `
+                    @keyframes pulse {
+                        0% { transform: scale(1); }
+                        50% { transform: scale(1.05); }
+                        100% { transform: scale(1); }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+        }
+        
+        // Setup event listeners
+        function setupEventListeners() {
+            document.getElementById('submitBtn').addEventListener('click', submitTest);
+        }
+        
+        // Function to send results to WhatsApp with specific format
+        function sendToWhatsApp(studentName, score, totalQuestions, wrongQuestions) {
+            // Prepare WhatsApp message in the specific format you requested
+            let whatsappMessage = `*ISLAMIA (+2) HIGH SCHOOL SIMRI BAKHTIYARPUR SAHARSA*\n`;
+            whatsappMessage += `*Result Bihar Board PYQ Series*\n\n`;
+            whatsappMessage += `*Student:* ${studentName}\n`;
+            whatsappMessage += `*Roll No:* ${document.getElementById('rollNumber').value || "Not provided"}\n`;
+            whatsappMessage += `*Class:* 10\n`;
+            whatsappMessage += `*Subject:* Science (Physics)\n`;
+            whatsappMessage += `*Score:* ${score}/${totalQuestions}\n`;
+            whatsappMessage += `*Percentage:* ${((score/totalQuestions)*100).toFixed(2)}%\n`;
+            
+            if (wrongQuestions.length > 0) {
+                whatsappMessage += `*Incorrect Questions:* ${wrongQuestions.join(', ')}\n`;
+            } else {
+                whatsappMessage += `*Incorrect Questions:* None (Perfect Score!)\n`;
+            }
+            
+            // Teacher's feedback based on score
+            let feedback = '';
+            if (score >= 40) {
+                feedback = "Excellent! Strong conceptual understanding of Magnetism.";
+            } else if (score >= 30) {
+                feedback = "Good. Solid grasp of most concepts.";
+            } else if (score >= 20) {
+                feedback = "Satisfactory. Needs more practice with PYQs.";
+            } else {
+                feedback = "Needs improvement. Review the chapter thoroughly.";
+            }
+            
+            whatsappMessage += `*Teacher's Feedback:* ${feedback}\n\n`;
+            whatsappMessage += `────────────────────\n`;
+            whatsappMessage += `*From:* Md Seraj Ahmad (TGT Math Teacher ISLAMIA +2 High School Simri Bakhtiyarpur Saharsa)\n`;
+            whatsappMessage += `*Email:* seraj52.sab@gmail.com\n`;
+            whatsappMessage += `*Mobile:* 9576739852\n`;
+            whatsappMessage += `────────────────────\n`;
+            whatsappMessage += `For any queries, please contact directly.`;
+            
+            // Show preview of the message
+            document.getElementById('previewMessage').innerHTML = `<strong>WhatsApp Message Preview:</strong><br>${whatsappMessage.replace(/\n/g, '<br>').replace(/\*/g, '')}`;
+            document.getElementById('previewMessage').style.display = 'block';
+            
+            // Encode the message for URL
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            
+            // WhatsApp number (using your provided mobile number)
+            const whatsappNumber = "9576739852";
+            
+            // Create WhatsApp share URL
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+            
+            // Update notification message
+            document.getElementById('whatsappMessage').innerHTML = 
+                `Results ready for WhatsApp! <a href="${whatsappURL}" target="_blank" style="color: white; text-decoration: underline; font-weight: bold;">Click here to send results to teacher</a>`;
+            
+            // Show notification
+            document.getElementById('whatsappNotification').style.display = 'block';
+            
+            // Scroll to notification
+            document.getElementById('whatsappNotification').scrollIntoView({ behavior: 'smooth' });
+            
+            return whatsappURL;
+        }
+        
+        // Submit test function
+        function submitTest() {
+            // Stop timer
+            clearInterval(timerInterval);
+            
+            // Get student details
+            const studentName = document.getElementById('studentName').value || "Not provided";
+            const rollNumber = document.getElementById('rollNumber').value || "Not provided";
+            
+            // Calculate score
+            let score = 0;
+            let wrongQuestions = [];
+            
+            questions.forEach((q, index) => {
+                if (userAnswers[index] === q.correct) {
+                    score++;
+                } else {
+                    wrongQuestions.push(index + 1);
+                }
+            });
+            
+            // Display result
+            document.getElementById('resultSection').style.display = 'block';
+            document.getElementById('answerKey').style.display = 'block';
+            
+            // Scroll to result
+            document.getElementById('resultSection').scrollIntoView({ behavior: 'smooth' });
+            
+            // Display result details
+            document.getElementById('resultDetails').innerHTML = `
+                <p style="font-size: 18px; margin-bottom: 10px;"><strong>Student Name:</strong> ${studentName}</p>
+                <p style="font-size: 18px; margin-bottom: 15px;"><strong>Roll Number:</strong> ${rollNumber}</p>
+                <p style="font-size: 18px; margin-bottom: 15px;"><strong>Class:</strong> 10</p>
+                <p style="font-size: 18px; margin-bottom: 15px;"><strong>Subject:</strong> Science (Physics - Magnetism)</p>
+            `;
+            
+            // Display score
+            document.getElementById('scoreDisplay').textContent = `${score} / 45`;
+            
+            // Display wrong questions
+            const wrongList = document.getElementById('wrongList');
+            if (wrongQuestions.length > 0) {
+                wrongList.innerHTML = wrongQuestions.map(q => `<span class="wrong-item">Q${q}</span>`).join('');
+                document.getElementById('wrongQuestions').style.display = 'block';
+            } else {
+                document.getElementById('wrongQuestions').style.display = 'none';
+            }
+            
+            // Display feedback
+            const feedbackDiv = document.getElementById('feedback');
+            let feedbackText = '';
+            let feedbackClass = '';
+            
+            if (score >= 40) {
+                feedbackText = `Excellent performance, ${studentName.split(' ')[0] || 'Student'}! You have mastered the Magnetism chapter.`;
+                feedbackClass = 'excellent';
+            } else if (score >= 30) {
+                feedbackText = `Good attempt, ${studentName.split(' ')[0] || 'Student'}. You understand most concepts of Magnetism and Electromagnetism.`;
+                feedbackClass = 'good';
+            } else if (score >= 20) {
+                feedbackText = `Satisfactory effort, ${studentName.split(' ')[0] || 'Student'}. Review electromagnetic induction and magnetic effects.`;
+                feedbackClass = 'good';
+            } else {
+                feedbackText = `You need significant improvement, ${studentName.split(' ')[0] || 'Student'}. Please study the Magnetism chapter thoroughly.`;
+                feedbackClass = 'improvement';
+            }
+            
+            feedbackDiv.innerHTML = `<div class="feedback ${feedbackClass}">${feedbackText}</div>`;
+            
+            // Display answer key
+            displayAnswerKey();
+            
+            // Send results to WhatsApp with specific format
+            const whatsappURL = sendToWhatsApp(studentName, score, questions.length, wrongQuestions);
+        }
+        
+        // Display answer key
+        function displayAnswerKey() {
+            const keyGrid = document.getElementById('keyGrid');
+            keyGrid.innerHTML = '';
+            
+            questions.forEach((q, index) => {
+                const keyItem = document.createElement('div');
+                keyItem.className = 'key-item';
+                keyItem.innerHTML = `
+                    <span class="key-q">Q${index + 1}</span>
+                    <span class="key-ans">${String.fromCharCode(65 + q.correct)}</span>
+                `;
+                keyGrid.appendChild(keyItem);
+            });
+        }
+    </script>
+</body>
+</html>
